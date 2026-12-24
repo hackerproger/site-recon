@@ -1,0 +1,6 @@
+# Python caches and build artifacts (may embed local absolute paths)
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
